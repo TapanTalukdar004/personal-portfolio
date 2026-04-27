@@ -21,7 +21,16 @@ export default function BioSection() {
       id="bio"
       className="relative w-full px-4 md:px-10 pt-32 pb-20 flex flex-col items-center overflow-hidden"
     >
-      <audio ref={audioRef} src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3" loop />
+      <audio 
+        ref={audioRef} 
+        src="/assets/resonance.m4a" 
+        loop 
+        onPlay={(e) => {
+          if (e.currentTarget.currentTime === 0) {
+            e.currentTarget.currentTime = 21;
+          }
+        }}
+      />
 
       {/* ── Cinematic Smoke Fade Overlay ── */}
       <div 
