@@ -32,7 +32,7 @@ export function drawCover(
  */
 export function loaderFrameUrl(index: number): string {
   const padded = String(index).padStart(3, "0");
-  return `/intro-screen/ezgif-frame-${padded}.png`;
+  return `/intro-screen/ezgif-frame-${padded}.webp`;
 }
 
 /**
@@ -41,7 +41,7 @@ export function loaderFrameUrl(index: number): string {
  */
 export function scrollFrameUrl(index: number): string {
   const padded = String(index).padStart(3, "0");
-  return `/new-scrolling/ezgif-frame-${padded}.png`;
+  return `/new-scrolling/ezgif-frame-${padded}.webp`;
 }
 
 /**
